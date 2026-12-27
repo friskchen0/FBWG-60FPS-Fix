@@ -1,0 +1,13 @@
+# Keep local game files, backups and test copies out of the repository.
+init.js
+*.bak
+*.tmp
+*.zip
+*.exe
+*.dll
+/resources/
+/fixtures/
+/private/
+node_modules/
+.DS_Store
+Thumbs.db
